@@ -17,7 +17,7 @@
   doi = {10.48550/arXiv.2609.18381},
   url = {https://arxiv.org/abs/2609.18381},
   abstract = {Despite their high accuracy on point-wise metrics, machine learning weather forecasting models can exhibit different failure modes such as blurring, periodic irregularities, and other unphysical spatial artifacts. This has motivated a variety of metrics to detect known failure cases. Existing metrics fix a representation or transformation in advance, and that choice limits the artifacts they can detect. We propose to train a discriminator for separating reference data from the model's output, and using its output logit to obtain a divergence-like realism score. The discriminator learns whatever separates the model's fields from real weather, adapting to whichever failure mode that model exhibits. We compare our learned atmospheric critic to existing metrics using various synthetic corruptions applied to ERA5 reanalysis data. Our method successfully identifies the corruptions and ranks their severity, while existing metrics fail on at least one corruption. Additionally, we evaluate forecasts from real weather models, and find that the realism score degrades with longer lead times and the metric generally assigns higher realism to numerical models than to machine learning models.},
-  preview = {https://arxiv.org/html/2609.18381v1/fig1_method_schematic_v6.png}
+  preview = {2026-weather-critic.png}
 }
 
 @misc{trentini_integrating_2026,
@@ -32,7 +32,7 @@
   doi = {10.48550/arXiv.2607.05658},
   url = {https://arxiv.org/abs/2607.05658},
   abstract = {Global Navigation Satellite Systems (GNSS), best known for positioning, also serve weather science, as atmospheric water vapour delays their signals. This delay, the Zenith Wet Delay (ZWD), is a direct, all-weather measure of column moisture. Although assimilated into numerical weather prediction for decades, ZWD is not yet used by leading machine learning weather models (MLWM), despite addressing a known deficiency: the underestimation of severe precipitation. Here we present the first integration of GNSS-derived ZWD into Aurora, a state-of-the-art weather foundation model. Our extended Aurora learns ZWD with skill comparable to its pretrained variables. More importantly, including ZWD systematically improves forecasts when fine-tuning for six-hour accumulated precipitation. Gains grow with severity, reaching an 8.8\% increase in Equitable Threat Score at the 99th percentile, while the precipitation power spectrum becomes more realistic at synoptic and planetary scales. Direct GNSS observations therefore encode information that MLWM can exploit for high-impact precipitation.},
-  preview = {https://arxiv.org/html/2607.05658v2/figures/model_diagrams/model_diagram_after_revision.png}
+  preview = {2026-gnss-aurora.png}
 }
 
 @inproceedings{lehmann_long_rollout_2026,
